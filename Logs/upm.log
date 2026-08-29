@@ -1,0 +1,39 @@
+[2026-08-27T00:40:51.717Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.10f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 780 --ipc-path Unity-Upm-780 -l 2 --log-file 'D:\\UNITY\\My Plane/Logs/upm.log'
+[2026-08-27T00:40:51.763Z][INFO] IPC server started (IPC path=Unity-Upm-780).
+[2026-08-27T00:40:51.764Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-780.
+[2026-08-27T00:41:16.427Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:41:16.639Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:41:16.652Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-08-27T00:41:28.039Z][INFO] config:project:get-registries --> 200 (11387 ms)
+[2026-08-27T00:41:28.127Z][INFO] project:list-packages --> 200 (11489 ms)
+[2026-08-27T00:41:28.128Z][INFO] project:list-packages --> 200 (11701 ms)
+[2026-08-27T00:41:32.475Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:41:32.504Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:41:32.699Z][INFO] project:list-packages --> 200 (224 ms)
+[2026-08-27T00:41:32.726Z][INFO] project:list-packages --> 200 (223 ms)
+[2026-08-27T00:41:47.647Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:41:47.803Z][INFO] project:list-packages --> 200 (156 ms)
+[2026-08-27T00:41:47.912Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-08-27T00:41:47.917Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-08-27T00:42:01.568Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:42:01.715Z][INFO] project:list-packages --> 200 (147 ms)
+[2026-08-27T00:42:11.723Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:42:11.752Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:42:11.950Z][INFO] project:list-packages --> 200 (227 ms)
+[2026-08-27T00:42:11.968Z][INFO] project:list-packages --> 200 (216 ms)
+[2026-08-27T00:42:11.973Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-08-27T00:42:12.101Z][INFO] project:list-packages --> 200 (129 ms)
+[2026-08-27T00:42:12.127Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-08-27T00:42:12.131Z][INFO] config:project:get-registries --> 200 (4 ms)
